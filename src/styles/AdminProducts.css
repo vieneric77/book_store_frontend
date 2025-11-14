@@ -1,0 +1,40 @@
+.table thead th {
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+  padding: 12px 8px;
+}
+
+.table thead th:nth-child(1) {
+  background-color: #6c5ce7; /* ID - tím */
+}
+
+.table thead th:nth-child(2) {
+  background-color: #00b894; /* Tên sản phẩm - xanh lá */
+}
+
+.table thead th:nth-child(3) {
+  background-color: #fd79a8; /* Tác giả - hồng */
+}
+
+.table thead th:nth-child(4) {
+  background-color: #0984e3; /* Giá - xanh dương */
+}
+
+.table thead th:nth-child(5) {
+  background-color: #d63031; /* Kho - đỏ */
+}
+
+.table thead th:nth-child(6) {
+  background-color: #e17055; /* Category - cam */
+}
+
+.table thead th:nth-child(7) {
+  background-color: #00cec9; /* Hành động - xanh ngọc */
+}
+
+/* Gradient nếu muốn */
+.table thead th {
+  background-image: linear-gradient(45deg, #6c5ce7, #00b894, #fd79a8);
+  color: #fff;
+}

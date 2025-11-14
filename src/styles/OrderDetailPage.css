@@ -1,0 +1,136 @@
+.order-detail-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.order-header h1 {
+  font-size: 1.8rem;
+  color: #222;
+}
+
+.btn-back {
+  background: #f5f5f5;
+  color: #333;
+  padding: 10px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.25s ease;
+}
+
+.btn-back:hover {
+  background: #007bff;
+  color: #fff;
+}
+
+/* Card styles */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card-header {
+  background: linear-gradient(135deg, #007bff, #3f8efc);
+  color: white;
+  padding: 16px 20px;
+  font-weight: 600;
+}
+
+.card-body {
+  padding: 25px 30px;
+}
+
+.info-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.info-block {
+  flex: 1;
+  min-width: 300px;
+}
+
+.info-block h4 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.info-block p {
+  margin: 6px 0;
+  font-size: 1rem;
+}
+
+/* Product section */
+.product-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.product-info {
+  flex: 2;
+}
+
+.product-info h4 {
+  margin-bottom: 6px;
+}
+
+.product-info .brand {
+  color: #888;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.product-info .desc {
+  color: #444;
+}
+
+.product-price {
+  flex: 1;
+  text-align: right;
+}
+
+.product-price .price {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.product-price .total {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #007bff;
+}
+
+.btn-view-product {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #007bff;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.25s ease;
+}
+
+.btn-view-product:hover {
+  background: #005fe0;
+}

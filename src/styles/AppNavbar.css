@@ -1,0 +1,59 @@
+.main-navbar {
+  background: linear-gradient(90deg, #20a5f2, #ffffff);
+  padding: 10px 0;
+  color: white;
+}
+
+.brand-logo {
+  font-size: 1.6rem;
+  color: #fff !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.brand-logo:hover {
+  transform: scale(1.05);
+}
+
+.brand-icon {
+  font-size: 1.8rem;
+  margin-right: 6px;
+}
+
+.brand-highlight {
+  color: #ffcc00;
+}
+
+.nav-links .nav-item {
+  color: #f8f9fa !important;
+  font-weight: 500;
+  padding: 8px 15px;
+  transition: all 0.3s ease;
+  border-radius: 20px;
+}
+
+.nav-links .nav-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff !important;
+}
+
+.user-dropdown {
+  background: white !important;
+  border: 1px solid #dee2e6 !important;
+  border-radius: 20px;
+  padding: 5px 15px;
+  font-weight: 500;
+}
+
+.user-dropdown:hover {
+  background-color: #f0f8ff !important;
+}
+
+.navbar-toggler {
+  border: none !important;
+}
+
+button.logout-btn {
+  border-radius: 20px;
+}
